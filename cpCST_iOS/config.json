@@ -1,0 +1,6 @@
+
+{
+  "initialLambda": 10.0,
+  "lambdaIncRate": 0.1,
+  "smoothing": 0.75
+}
